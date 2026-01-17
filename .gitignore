@@ -1,0 +1,6 @@
+**/ddp_fusion_self_*/
+**/__pycache__/
+logs/
+*.log
+results/
+**/self_attention*
